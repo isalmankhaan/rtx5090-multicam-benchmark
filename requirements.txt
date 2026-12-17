@@ -1,0 +1,8 @@
+# Prefer using an existing GPUHub CUDA-enabled PyTorch environment.
+# Tested experiment versions (Nov 2026): ultralytics 8.4.154, torch 2.8.0+cu128, OpenCV 4.5.5.
+ultralytics==8.4.154
+numpy
+opencv-python-headless
+PyYAML
+matplotlib
+# Install CUDA-enabled torch separately per your CUDA/PyTorch environment.

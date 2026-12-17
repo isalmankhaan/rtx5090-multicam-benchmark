@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.ultralytics/
+*.pt
+*.avi
+*.mp4
+results/latest.json
+results/decoder_*trial*.json
+results/decoder_trials.json
+logs/
+.DS_Store

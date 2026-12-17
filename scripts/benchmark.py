@@ -129,6 +129,8 @@ def run(args, camera_count, model, pool=None):
         'skipped_frames': skipped_ticks * camera_count,
         'drop_percent': round(100 * skipped_ticks / sample_count, 4),
         'aggregate_fps': round(processed_frames / args.seconds, 3),
+        'actual_wall_seconds': round(wall_duration, 3),
+        'actual_wall_fps': round(processed_frames / wall_duration, 3),
         'late_batches': late_batches, 'processed_batches': processed_ticks,
         'late_batch_percent': round(100 * late_batches / max(processed_ticks, 1), 4),
         'p95_completion_latency_ms': percentile(completed_ms, 95),

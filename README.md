@@ -59,8 +59,8 @@ Use a Linux host with an NVIDIA GPU and a working CUDA-enabled PyTorch installat
 
 ```bash
 # Clone the repository after publishing it on GitHub.
-# git clone https://github.com/<YOUR_USERNAME>/rtx5090-multicam-benchmark.git
-# cd rtx5090-multicam-benchmark
+git clone https://github.com/isalmankhaan/rtx5090-multicam-benchmark.git
+cd rtx5090-multicam-benchmark
 
 python -m venv .venv
 source .venv/bin/activate

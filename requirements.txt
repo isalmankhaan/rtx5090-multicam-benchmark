@@ -1,8 +1,18 @@
-# Prefer using an existing GPUHub CUDA-enabled PyTorch environment.
-# Tested experiment versions (Nov 2026): ultralytics 8.4.154, torch 2.8.0+cu128, OpenCV 4.5.5.
+
+# RTX 5090 multi-camera AI benchmark
+#
+# Original experiment environment:
+# PyTorch 2.8.0+cu128
+# Ultralytics 8.4.154
+# OpenCV 4.5.5
+#
+# Install a compatible CUDA-enabled PyTorch build separately
+# using the official installation instructions:
+# https://pytorch.org/get-started/locally/
+
 ultralytics==8.4.154
 numpy
 opencv-python-headless
 PyYAML
 matplotlib
-# Install CUDA-enabled torch separately per your CUDA/PyTorch environment.
+

@@ -110,9 +110,17 @@ videos/README.md              Input footage notes
 models/README.md              Model weight notes
 ```
 
+
 ## Article / discussion
 
-An earlier draft is archived as [`docs/archived_article_draft.pdf`](docs/archived_article_draft.pdf). Add your published Reddit discussion URL and final article here if desired.
+**Full experiment write-up:**
+
+[I Tested 24 Simulated AI Camera Streams on One RTX 5090. Here's Why FPS Wasn't the Whole Story.](https://www.reddit.com/r/computervision/s/JkK2Vi4Y7T)
+
+The article explains the benchmark setup, throughput and deadline measurements, decoder experiments, and practical limitations.
+
+An earlier draft is archived in [docs/archived_article_draft.pdf](docs/archived_article_draft.pdf).
+
 
 ## License
 
